@@ -74,31 +74,50 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
+  "query": "antitrust",
   "filters": {
-    "court": "string",
-    "filed_after": "string",
-    "filed_before": "string",
+    "court": "scotus",
+    "filed_after": "1990-01-01",
+    "filed_before": "2024-12-31",
     "status": "published",
-    "case_name": "string",
-    "judge": "string"
+    "case_name": "Ohio",
+    "judge": "Thomas"
   },
   "sort": "newest",
-  "source": "string",
-  "returned_results": 0,
+  "source": "CourtListener (Free Law Project)",
+  "returned_results": 3,
   "results": [
     {
-      "cluster_id": 0,
-      "title": "string",
-      "court": "string",
-      "date_filed": "string",
+      "cluster_id": 4510626,
+      "title": "Ohio v. American Express Co.",
+      "court": "Supreme Court of the United States",
+      "date_filed": "2018-06-25",
       "snippets": [
-        "string"
+        "antisteering provisions vio- late §1 of the Sherman Antitrust Act. The District Court agreed, finding that"
       ],
-      "url": "https://example.com/..."
+      "url": "https://www.courtlistener.com/opinion/4510626/ohio-v-american-express-co/"
+    },
+    {
+      "cluster_id": 4510530,
+      "title": "Ohio v. American Express Co.",
+      "court": "Supreme Court of the United States",
+      "date_filed": "2018-06-25",
+      "snippets": [
+        "antisteering provisions vio- late §1 of the Sherman Antitrust Act. The District Court agreed, finding that"
+      ],
+      "url": "https://www.courtlistener.com/opinion/4510530/ohio-v-american-express-co/"
+    },
+    {
+      "cluster_id": 4510625,
+      "title": "Ohio v. American Express Co.",
+      "court": "Supreme Court of the United States",
+      "date_filed": "2018-06-25",
+      "snippets": [
+        "antisteering provisions vio- late §1 of the Sherman Antitrust Act. The District Court agreed, finding that"
+      ],
+      "url": "https://www.courtlistener.com/opinion/4510625/ohio-v-american-express-co/"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
