@@ -2,13 +2,13 @@
 
 Scrape CourtListener with a JSON API. This repo has working Python examples for DataGuru's CourtListener scraper API: CourtListener Opinion Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## CourtListener APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [CourtListener Opinion Search](#courtlistener-opinion-search) | Search CourtListener court opinions by keyword, court, judge, case name or filing date and get up to 20 of the newest matches with case names, courts, filing dates, text excerpts and links. | $0.0012 | [https://dataguru.cc/apis/courtlistener-opinion-search/](https://dataguru.cc/apis/courtlistener-opinion-search/) |
+| [CourtListener Opinion Search](#courtlistener-opinion-search) | Search CourtListener court opinions by keyword, court, judge, case name or filing date and get up to 20 of the newest matches with case names, courts, filing dates, text excerpts and links. | $0.0006 | [https://dataguru.cc/apis/courtlistener-opinion-search/](https://dataguru.cc/apis/courtlistener-opinion-search/) |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search CourtListener court opinions by keyword, court, judge, case name or filing date and get up to 20 of the newest matches with case names, courts, filing dates, text excerpts and links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/courtlistener/opinions/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/courtlistener-opinion-search/
 - Documentation: https://dataguru.cc/documentation/courtlistener-opinion-search/
