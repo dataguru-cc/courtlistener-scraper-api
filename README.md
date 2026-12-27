@@ -44,7 +44,7 @@ Search CourtListener court opinions by keyword, court, judge, case name or filin
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/courtlistener/opinions/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/courtlistener-opinion-search/
 - Documentation: https://dataguru.cc/documentation/courtlistener-opinion-search/
 
